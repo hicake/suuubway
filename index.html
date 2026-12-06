@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Subway Runner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game"></div>
+  <div class="hud">
+    <div class="stat"><span>СЧЁТ</span><b id="score">0</b></div>
+    <div class="stat"><span>МОНЕТЫ</span><b id="coins">0</b></div>
+    <div class="stat"><span>РЕКОРД</span><b id="best">0</b></div>
+  </div>
+  <div id="overlay" class="overlay">
+    <div class="panel">
+      <div class="eyebrow">ENDLESS RUNNER</div>
+      <h1 id="title">SUBWAY<br><em>RUNNER</em></h1>
+      <p id="message">Уворачивайся от поездов, прыгай и собирай монеты!</p>
+      <button id="start">НАЧАТЬ ЗАБЕГ</button>
+      <div class="help">← → смена полосы &nbsp; • &nbsp; ↑ прыжок &nbsp; • &nbsp; ↓ подкат</div>
+    </div>
+  </div>
+  <div class="mobile-controls">
+    <button data-action="left">←</button><button data-action="jump">↑</button>
+    <button data-action="slide">↓</button><button data-action="right">→</button>
+  </div>
+  <script type="module" src="game.js"></script>
+</body>
+</html>

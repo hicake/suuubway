@@ -375,7 +375,7 @@ function animate(){
     }
     if(sliding>0)sliding-=dt;
     player.scale.y=sliding>0?.55:1;
-    player.position.y=fallingOffTrain?fallY:(climbingRamp?rideHeight:(ridingTrain?rideHeight:jumpY))+(sliding>0?-.2:0);
+    player.position.y=fallingOffTrain?fallY:(climbingRamp?rideHeight:(ridingTrain?rideHeight+(trainJumping?jumpY:0):jumpY))+(sliding>0?-.2:0);
     // Scroll the ground texture and recycle nearby geometry to create an endless moving track.
     gravelTex.offset.y-=speed*dt/180;
     for(const sleeper of sleepers){
